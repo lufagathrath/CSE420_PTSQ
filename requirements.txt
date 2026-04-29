@@ -1,0 +1,23 @@
+# CSE420 PT-Stream-Q Dependencies
+# Generated from development environment
+
+# Core ML Framework
+torch>=2.5.1
+torchvision>=0.20.1
+torchaudio>=2.5.1
+
+# Numerical Computing
+numpy>=2.2.6
+scipy>=1.15.3
+
+# Reinforcement Learning
+gymnasium>=1.2.2
+minatar>=1.0.15
+
+# Data Analysis & Visualization
+pandas>=2.3.3
+matplotlib>=3.10.8
+seaborn>=0.13.2
+
+# Note: For CUDA support, install PyTorch with CUDA:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
